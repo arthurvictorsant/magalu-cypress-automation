@@ -180,10 +180,5 @@ npm install
 - Waits estratégicos garantem carregamento completo das páginas
 - Logs detalhados facilitam debugging
 
-## 🎓 Baseado em
 
-Este projeto foi criado baseado na estrutura do projeto `Teste_Tecnico_Ene` (EBAC Shop), adaptado para a Magazine Luiza.
 
-## 📄 Licença
-
-ISC
