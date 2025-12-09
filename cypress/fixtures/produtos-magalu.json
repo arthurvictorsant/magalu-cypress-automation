@@ -1,0 +1,19 @@
+{
+  "produtos": [
+    {
+      "termo_busca": "geladeira",
+      "nome_esperado": "Geladeira",
+      "categoria": "Eletrodomésticos"
+    },
+    {
+      "termo_busca": "notebook",
+      "nome_esperado": "Notebook",
+      "categoria": "Informática"
+    },
+    {
+      "termo_busca": "smartphone",
+      "nome_esperado": "Smartphone",
+      "categoria": "Celulares"
+    }
+  ]
+}
